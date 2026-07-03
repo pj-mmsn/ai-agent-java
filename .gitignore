@@ -1,0 +1,16 @@
+# IDE
+.idea/
+*.iml
+
+# Build
+target/
+*.class
+*.jar
+*.war
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
